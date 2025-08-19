@@ -1,0 +1,9 @@
+export { Search as SearchIcon } from "./Search";
+export { Home as HomeIcon } from "./Home";
+export { Channels as ChannelsIcon } from "./Channels";
+export { LiveSport as LiveSportIcon } from "./LiveSport";
+export { Movies as MoviesIcon } from "./Movies";
+export { Series as SeriesIcon } from "./Series";
+export { Kids as KidsIcon } from "./Kids";
+export { Play as PlayIcon } from "./Play";
+export { AddToList as AddToListIcon } from "./AddToList";

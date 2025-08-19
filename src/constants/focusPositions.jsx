@@ -1,0 +1,4 @@
+export const FOCUS_POSITIONS = {
+  HORIZONTAL: "HORIZONTAL",
+  VERTICAL: "VERTICAL",
+};

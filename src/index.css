@@ -1,0 +1,244 @@
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Noto+Sans:wght@100;200;300;400;500;600;700;800;900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* GLOBAL START */
+* {
+  -ms-overflow-style: none; /* IE & Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+*::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+body {
+  font-family: "Roboto", sans-serif;
+  padding: 0;
+  margin: 0;
+  background-color: #131314;
+  color: white;
+  overflow: hidden;
+}
+p {
+  margin: 0;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+}
+.hideScroll::-webkit-scrollbar {
+  display: none;
+}
+.center {
+  text-align: center;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+.hideScroll::-webkit-scrollbar {
+  display: none;
+}
+.bottomGradient {
+  background: rgb(0, 0, 0);
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0.7931547619047619) 20%,
+    rgba(0, 0, 0, 0) 100%
+  );
+}
+.topGradient {
+  background: rgb(19, 19, 20);
+  background: linear-gradient(
+    0deg,
+    rgba(19, 19, 20, 1) 16%,
+    rgba(19, 19, 20, 0.15449929971988796) 30%
+  );
+}
+.card-gradient {
+  background: linear-gradient(
+    279.12deg,
+    rgba(59, 93, 179, 0.5) 11.49%,
+    rgba(255, 255, 255, 0) 98.85%
+  );
+}
+/* GLOBAL END */
+
+/* LOADER START */
+.loader-wrapper {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+.loader {
+  border: 4px solid #5f5f5f;
+  border-radius: 50%;
+  border-top: 4px solid #0f1683;
+  width: 60px;
+  height: 60px;
+  -webkit-animation: spin 2s linear infinite;
+  animation: spin 2s linear infinite;
+}
+.smallLoader {
+  border: 4px solid #5f5f5f;
+  border-radius: 50%;
+  border-top: 4px solid #0f1683;
+  width: 40px;
+  height: 40px;
+  -webkit-animation: spin 2s linear infinite;
+  animation: spin 2s linear infinite;
+}
+@-webkit-keyframes spin {
+  0% {
+    -webkit-transform: rotate(0deg);
+  }
+  100% {
+    -webkit-transform: rotate(360deg);
+  }
+}
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+/* LOADER END */
+
+/* MODAL START */
+.modalBg {
+  background-color: rgba(0, 0, 0, 0.6);
+  width: 100%;
+  height: 100%;
+  z-index: 999;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  position: absolute;
+}
+.centered {
+  z-index: 99999;
+  background-color: #1e1f20;
+  color: #ffffff;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.horizontalCentered {
+  z-index: 99999;
+  position: fixed;
+  left: 50%;
+  transform: translate(0%, -50%);
+}
+/* MODAL END */
+
+/* HEADER START */
+.gradientBackground {
+  background: linear-gradient(90deg, #000000 50%, rgba(0, 0, 0, 0) 100%);
+}
+.gradientToTop {
+  background: rgb(0, 0, 0);
+  background: linear-gradient(0deg, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0) 100%);
+}
+/* HEADER END */
+
+/* ICON COLORS START */
+.filter-icon-color {
+  filter: invert(0%) sepia(100%) saturate(0%) hue-rotate(0deg) brightness(8%)
+    contrast(200%);
+}
+.icon-color {
+  filter: invert(86%) sepia(7%) saturate(320%) hue-rotate(160deg)
+    brightness(96%) contrast(85%);
+}
+/* ICON COLORS END */
+
+/* Animations START */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Apply the fade-in animation to the element */
+.fade-in {
+  animation-name: fadeIn;
+  animation-duration: 0.7s; /* Duration of the animation */
+  animation-timing-function: ease-in; /* Timing function for smoothness */
+  animation-fill-mode: forwards; /* Maintain the end state after animation */
+}
+/* Animations END */
+
+.brd {
+  border: 2px solid red;
+}
+
+/* react-loading-skeleton */
+@keyframes react-loading-skeleton {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.react-loading-skeleton {
+  --base-color: #ebebeb;
+  --highlight-color: #f5f5f5;
+  --animation-duration: 1.5s;
+  --animation-direction: normal;
+  --pseudo-element-display: block; /* Enable animation */
+
+  background-color: var(--base-color);
+
+  width: 100%;
+  border-radius: 0.25rem;
+  display: inline-flex;
+  line-height: 1;
+
+  position: relative;
+  user-select: none;
+  overflow: hidden;
+}
+
+.react-loading-skeleton::after {
+  content: " ";
+  display: var(--pseudo-element-display);
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 100%;
+  background-repeat: no-repeat;
+  background-image: var(
+    --custom-highlight-background,
+    linear-gradient(
+      90deg,
+      var(--base-color) 0%,
+      var(--highlight-color) 50%,
+      var(--base-color) 100%
+    )
+  );
+  transform: translateX(-100%);
+
+  animation-name: react-loading-skeleton;
+  animation-direction: var(--animation-direction);
+  animation-duration: var(--animation-duration);
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+@media (prefers-reduced-motion) {
+  .react-loading-skeleton {
+    --pseudo-element-display: none; /* Disable animation */
+  }
+}

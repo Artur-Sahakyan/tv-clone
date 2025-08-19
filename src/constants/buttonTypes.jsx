@@ -1,0 +1,6 @@
+export const BUTTON_TYPES = {
+  FILLED: "FILLED",
+  ICON: "ICON",
+  LARGE: "LARGE",
+  LARGE_SMALL: "LARGE_SMALL",
+};
